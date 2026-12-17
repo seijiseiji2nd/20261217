@@ -1,0 +1,53 @@
+
+@charset "utf-8";
+
+.container {
+    overflow: auto;
+    scroll-snap-type: y mandatory;
+    height: 100vh;
+}
+
+.area {
+    scroll-snap-align: start;
+
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* 背景画像の設定 */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* 基本スタイル */
+body {
+    font-size: 3rem;
+    text-align: center;
+    color: #fff;
+    margin: 0;
+}
+
+
+/* 春：桜をイメージしたピンク */
+.spring {
+    color: #ffb7c5;
+}
+
+/* 夏：海をイメージした水色 */
+.summer {
+    color: #00bfff;
+}
+
+/* 秋：紅葉をイメージしたオレンジ */
+.autumn {
+    color: #ff7518;
+}
+
+/* 冬：雪をイメージした白 */
+.winter {
+    color: #ffffff;
+}

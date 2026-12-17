@@ -1,0 +1,20 @@
+@charset "utf-8";
+#parallax {
+  /* JSで位置を制御するため、最初は固定しない */
+  background: url("https://images.unsplash.com/photo-1500964757637-c85e8a162699?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3Mzc1MzE1NzN8&ixlib=rb-4.0.3&q=85")
+    center/cover no-repeat;
+  height: 600px;
+}
+
+/* 基本スタイル */
+body {
+  text-align: center;
+}
+header,
+main {
+  padding: 60px 20px;
+  text-align: center;
+}
+main {
+  height: 800px;
+}
